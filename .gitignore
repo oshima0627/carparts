@@ -1,0 +1,8 @@
+# 依存と生成物
+node_modules/
+.next/
+out/
+.wrangler/
+.dev.vars
+*.tsbuildinfo
+next-env.d.ts

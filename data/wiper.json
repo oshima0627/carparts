@@ -1,0 +1,977 @@
+{
+  "schemaVersion": 1,
+  "category": "wiper",
+  "updated": "2026-12-23",
+  "records": [
+    {
+      "id": "wp-aqua-nhp10-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜2021年6月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D65",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-aqua-nhp10-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜2021年6月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D35",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-aqua-mxpk-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10・MXPK11・MXPK15・MXPK16",
+        "yearRange": "2021年7月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D65",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-aqua-mxpk-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10・MXPK11・MXPK15・MXPK16",
+        "yearRange": "2021年7月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D35",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-prius-30-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年11月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D65",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-prius-30-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年11月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-prius-50-late-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2017年11月〜2022年12月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D70",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-prius-50-late-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2017年11月〜2022年12月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-prius-60-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "MXWH60・MXWH65・ZVW60・ZVW65・MXWH61",
+        "yearRange": "2023年1月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D70",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-prius-60-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "MXWH60・MXWH65・ZVW60・ZVW65・MXWH61",
+        "yearRange": "2023年1月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D35",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-yaris-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210・MXPA10・MXPA15",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D60",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-yaris-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210・MXPA10・MXPA15",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-yariscross-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリスクロス",
+        "modelCode": "MXPB10・MXPB15・MXPJ10・MXPJ15",
+        "yearRange": "2020年8月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D60",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-yariscross-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリスクロス",
+        "modelCode": "MXPB10・MXPB15・MXPJ10・MXPJ15",
+        "yearRange": "2020年8月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-harrier-60-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "AVU65W・ZSU60W・ZSU65W・ASU60W・ASU65W",
+        "yearRange": "2013年12月〜2020年5月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D65",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-harrier-60-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "AVU65W・ZSU60W・ZSU65W・ASU60W・ASU65W",
+        "yearRange": "2013年12月〜2020年5月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-harrier-80-d",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "AXUH80・AXUH85・AXUP85・MXUA80・MXUA85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D65",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-harrier-80-p",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "AXUH80・AXUH85・AXUP85・MXUA80・MXUA85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-nbox-jf1-d",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF1・JF2",
+        "yearRange": "2011年12月〜2017年8月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D45",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-nbox-jf1-p",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF1・JF2",
+        "yearRange": "2011年12月〜2017年8月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D43",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-nbox-jf3-d",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3・JF4",
+        "yearRange": "2017年9月〜2023年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-nbox-jf3-p",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3・JF4",
+        "yearRange": "2017年9月〜2023年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D43",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-nbox-jf5-d",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF5・JF6",
+        "yearRange": "2023年10月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-nbox-jf5-p",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF5・JF6",
+        "yearRange": "2023年10月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D43",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-fit-gk-d",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6・GP5・GP6",
+        "yearRange": "2013年9月〜2020年1月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D65+C-7",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "conditional",
+      "notes": "品番末尾の「+C-7」は付属アダプターC-7を使う適合です。出典の適合表の表記どおりです。",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-fit-gk-p",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6・GP5・GP6",
+        "yearRange": "2013年9月〜2020年1月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D35",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "conditional",
+      "notes": "品番末尾の「+C-7」は付属アダプターC-7を使う適合です。出典の適合表の表記どおりです。",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-tanto-la600a-d",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2013年10月〜2016年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-tanto-la600a-p",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2013年10月〜2016年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D45",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-tanto-la600b-d",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2016年11月〜2019年6月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-tanto-la600b-p",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2016年11月〜2019年6月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D45",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-tanto-la650-d",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA650S・LA660S",
+        "yearRange": "2019年7月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-tanto-la650-p",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA650S・LA660S",
+        "yearRange": "2019年7月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-jimny-jb64-d",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64W",
+        "yearRange": "2018年7月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-jimny-jb64-p",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64W",
+        "yearRange": "2018年7月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D40",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-spacia-mk53a-d",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2017年12月〜2020年7月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-spacia-mk53a-p",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2017年12月〜2020年7月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-spacia-mk53b-d",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2020年8月〜2023年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-spacia-mk53b-p",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2020年8月〜2023年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-spacia-mk54-d",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK54S・MK94S",
+        "yearRange": "2023年11月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-spacia-mk54-p",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK54S・MK94S",
+        "yearRange": "2023年11月〜"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D48",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-serena-c27-d",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27・GC27・GFC27・GFNC27・GNC27・HC27・HFC27",
+        "yearRange": "2016年8月〜2022年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D60+C-7",
+        "name": "デザインワイパー（D品番）",
+        "position": "運転席側"
+      },
+      "fit": "conditional",
+      "notes": "適合表では「注7 D60 +C-7」「D35+C-7」と記載。注7は純正ワイパーより寸法が短い場合がある旨の注意です。",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "wp-serena-c27-p",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27・GC27・GFC27・GFNC27・GNC27・HC27・HFC27",
+        "yearRange": "2016年8月〜2022年10月"
+      },
+      "category": "wiper",
+      "part": {
+        "kind": "compatible",
+        "maker": "NWB（デンソーワイパシステムズ）",
+        "partNumber": "D35+C-7",
+        "name": "デザインワイパー（D品番）",
+        "position": "助手席側"
+      },
+      "fit": "conditional",
+      "notes": "適合表では「注7 D60 +C-7」「D35+C-7」と記載。注7は純正ワイパーより寸法が短い場合がある旨の注意です。",
+      "source": {
+        "url": "https://www.nwb.co.jp/pdf/compatibility/2026-2027.pdf",
+        "title": "NWB（デンソーワイパシステムズ）ワイパー適合表 雨用ワイパー＆替えゴム 2026-2027",
+        "verifiedOn": "2026-12-23"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Cloudflare Workers Assets のヘッダ設定（out/ 直下に置かれたものが読まれる）。
+# ファイル名にハッシュを付けていないので、長い max-age は避ける。
+# HTML は既定のまま毎回検証させる。
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/*
+  Cache-Control: public, max-age=86400
+
+/favicon.svg
+  Cache-Control: public, max-age=604800

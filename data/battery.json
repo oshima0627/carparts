@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "category": "battery",
+  "updated": "2026-12-23",
+  "records": [
+    {
+      "id": "bt-prius-60",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "MXWH60",
+        "yearRange": "2023年1月〜",
+        "engine": "M20A-FXS"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-355LN1",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN1。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2263?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%8C%EF%BE%9F%EF%BE%98%EF%BD%B3%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（プリウス MXWH60）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-prius-50",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50",
+        "yearRange": "2015年12月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-355LN1",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN1。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2269?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%8C%EF%BE%9F%EF%BE%98%EF%BD%B3%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（プリウス ZVW50）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-aqua-mxpk10",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10",
+        "yearRange": "2021年7月〜",
+        "engine": "M15A-FXE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-345LN0",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN0。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/118?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%B1%EF%BD%B8%EF%BD%B1",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（アクア MXPK10）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-aqua-nhp10",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜",
+        "engine": "1NZ-FXE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "EHJ-S42B20R",
+        "name": "EHJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：S34B20R。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/126?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%B1%EF%BD%B8%EF%BD%B1",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（アクア NHP10）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-yaris-ksp210",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210",
+        "yearRange": "2020年2月〜",
+        "engine": "1KR-FE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-355LN1",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN1（寒冷地仕様は LN2）。標準仕様と寒冷地仕様で新車搭載バッテリーが異なります。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2490?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%94%EF%BE%98%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ヤリス KSP210）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-yaris-mxpa10",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "MXPA10",
+        "yearRange": "2020年2月〜",
+        "engine": "M15A-FKS"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-345LN0",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN0（寒冷地仕様は LN1）。標準仕様と寒冷地仕様で新車搭載バッテリーが異なります。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2492?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%94%EF%BE%98%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ヤリス MXPA10）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-yaris-mxph10",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス（ハイブリッド）",
+        "modelCode": "MXPH10",
+        "yearRange": "2020年2月〜",
+        "engine": "M15A-FXE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-345LN0",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN0。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2498?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%94%EF%BE%98%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ヤリス（ハイブリッド） MXPH10）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-harrier-mxua80",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "MXUA80",
+        "yearRange": "2020年6月〜",
+        "engine": "M20A-FKS"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-375LN2",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN2。適合型式欄は「ENJ-375LN2･375LN2-IS」と記載されています。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2175?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%8A%EF%BE%98%EF%BD%B1%EF%BD%B0",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ハリアー MXUA80）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-harrier-axuh80",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー（ハイブリッド）",
+        "modelCode": "AXUH80",
+        "yearRange": "2020年6月〜",
+        "engine": "A25A-FXS"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-375LN2",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN2。適合型式欄は「ENJ-375LN2･375LN2-IS」と記載されています。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2138?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%8A%EF%BE%98%EF%BD%B1%EF%BD%B0",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ハリアー（ハイブリッド） AXUH80）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-harrier-zsu60w",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "ZSU60W",
+        "yearRange": "2013年11月〜",
+        "engine": "3ZR-FAE",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-Q-95/95D23L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：Q-55。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/2147?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%8A%EF%BE%98%EF%BD%B1%EF%BD%B0",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ハリアー ZSU60W）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-corollacross-zsg10",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "ZSG10",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FAE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-355LN1",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN1。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/721?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%B6%EF%BE%9B%EF%BD%B0%EF%BE%97%20%EF%BD%B8%EF%BE%9B%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（カローラ クロス ZSG10）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-corollacross-zvg11",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "ZVG11",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-355LN1",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN1。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/723?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%B6%EF%BE%9B%EF%BD%B0%EF%BE%97%20%EF%BD%B8%EF%BE%9B%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（カローラ クロス（ハイブリッド） ZVG11）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-corollacross-mxga10",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "MXGA10",
+        "yearRange": "2023年10月〜",
+        "engine": "M20A-FKS"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-375LN2",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN2。適合型式欄は「ENJ-375LN2･375LN2-IS」と記載されています。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/722?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%B6%EF%BE%9B%EF%BD%B0%EF%BE%97%20%EF%BD%B8%EF%BE%9B%EF%BD%BD",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（カローラ クロス MXGA10）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-corollasport-zwe211h",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ（ハイブリッド）",
+        "modelCode": "ZWE211H",
+        "yearRange": "2018年6月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-355LN1",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：LN1。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/751?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%B6%EF%BE%9B%EF%BD%B0%EF%BE%97%20%EF%BD%BD%EF%BE%8E%EF%BE%9F%EF%BD%B0%EF%BE%82",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（カローラ スポーツ（ハイブリッド） ZWE211H）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-nbox-jf3",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3",
+        "yearRange": "2020年12月〜",
+        "engine": "S07B",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-M-55R/55B20R",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：M-42R。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/4750?maker=%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD&name=N-BOX",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（N-BOX JF3）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-nbox-jf5",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF5",
+        "yearRange": "2023年10月〜",
+        "engine": "S07B",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-M-55R/55B20R",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：M-42R。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/4748?maker=%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD&name=N-BOX",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（N-BOX JF5）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-fit-gk3",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3",
+        "yearRange": "2017年6月〜",
+        "engine": "L13B",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-N-75/75B24L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：N-65。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/5390?maker=%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD&name=%EF%BE%8C%EF%BD%A8%EF%BD%AF%EF%BE%84",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（フィット GK3）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-fit-gr1",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GR1",
+        "yearRange": "2020年2月〜",
+        "engine": "L13B",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-N-75/75B24L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：N-65。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/5371?maker=%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD&name=%EF%BE%8C%EF%BD%A8%EF%BD%AF%EF%BE%84",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（フィット GR1）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-fit-gr3",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット e:HEV",
+        "modelCode": "GR3",
+        "yearRange": "2020年2月〜",
+        "engine": "LEB"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "GHC-44B19L",
+        "name": "GHC"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：44B19L。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/5358?maker=%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD&name=%EF%BE%8C%EF%BD%A8%EF%BD%AF%EF%BE%84",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（フィット e:HEV GR3）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-serena-c27",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27",
+        "yearRange": "2016年8月〜",
+        "engine": "MR20DD",
+        "gradeNote": "充電制御車"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-N-75/75B24L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：55B24L-HR。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/3999?maker=%E6%97%A5%E7%94%A3%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BE%EF%BE%9A%EF%BE%85",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（セレナ C27）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-serena-hc27",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ e-POWER",
+        "modelCode": "HC27",
+        "yearRange": "2018年3月〜",
+        "engine": "HR12DE-EM57"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "GHC-60B24L",
+        "name": "GHC"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：46B24L。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/3997?maker=%E6%97%A5%E7%94%A3%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BE%EF%BE%9A%EF%BE%85",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（セレナ e-POWER HC27）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-serena-c28",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C28",
+        "yearRange": "2022年12月〜",
+        "engine": "MR20DD",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-390LN3-IS",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：L3-EFB。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/3979?maker=%E6%97%A5%E7%94%A3%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BE%EF%BE%9A%EF%BE%85",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（セレナ C28）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-serena-gc28",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ e-POWER",
+        "modelCode": "GC28",
+        "yearRange": "2023年4月〜",
+        "engine": "HR14DDe"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ENJ-375LN2",
+        "name": "ECO.R ENJ"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：L2。適合型式欄は「ENJ-375LN2･375LN2-IS」と記載されています。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/3983?maker=%E6%97%A5%E7%94%A3%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BD%BE%EF%BE%9A%EF%BE%85",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（セレナ e-POWER GC28）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-spacia-mk53s",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2017年12月〜",
+        "engine": "R06A"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-K-50R/50B19R",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：K-42R。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/7980?maker=%E3%82%B9%E3%82%BA%E3%82%AD&name=%EF%BD%BD%EF%BE%8D%EF%BE%9F%EF%BD%B0%EF%BD%BC%EF%BD%B1",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（スペーシア MK53S）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-spacia-mk94s",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK94S",
+        "yearRange": "2023年11月〜",
+        "engine": "R06D"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-K-50R/50B19R",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：K-42R。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/7977?maker=%E3%82%B9%E3%82%BA%E3%82%AD&name=%EF%BD%BD%EF%BE%8D%EF%BE%9F%EF%BD%B0%EF%BD%BC%EF%BD%B1",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（スペーシア MK94S）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-jimny-jb64w",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64W",
+        "yearRange": "2018年7月〜",
+        "engine": "R06A"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "GST-55B24L",
+        "name": "GST"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：55B24L。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/7906?maker=%E3%82%B9%E3%82%BA%E3%82%AD&name=%EF%BD%BC%EF%BE%9E%EF%BE%91%EF%BE%86%EF%BD%B0",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ジムニー JB64W）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-jimny-jb64w-iss",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64W",
+        "yearRange": "2021年10月〜",
+        "engine": "R06A",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-N-75/75B24L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：N-55。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/7908?maker=%E3%82%B9%E3%82%BA%E3%82%AD&name=%EF%BD%BC%EF%BE%9E%EF%BE%91%EF%BE%86%EF%BD%B0",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（ジムニー JB64W）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-tanto-la600s",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S",
+        "yearRange": "2013年10月〜",
+        "engine": "KF",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-M-55/55B20L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：M-42。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/8306?maker=%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD&name=%EF%BE%80%EF%BE%9D%EF%BE%84",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（タント LA600S）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bt-tanto-la650s",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA650S",
+        "yearRange": "2019年7月〜",
+        "engine": "KF",
+        "gradeNote": "ISS（アイドリングストップ車）"
+      },
+      "category": "battery",
+      "part": {
+        "kind": "compatible",
+        "maker": "GSユアサ",
+        "partNumber": "ER-M-55/55B20L",
+        "name": "ECO.R（ER）"
+      },
+      "fit": "compatible",
+      "notes": "GSユアサ適合検索の新車搭載バッテリー表記：M-42。",
+      "source": {
+        "url": "https://gyb.gs-yuasa.com/fit/car/recommend/8300?maker=%E3%83%80%E3%82%A4%E3%83%8F%E3%83%84%E5%B7%A5%E6%A5%AD&name=%EF%BE%80%EF%BE%9D%EF%BE%84",
+        "title": "GSユアサ クルマ用バッテリー適合検索 商品紹介（タント LA650S）",
+        "verifiedOn": "2026-12-23"
+      }
+    }
+  ]
+}

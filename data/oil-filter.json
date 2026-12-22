@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "category": "oil-filter",
+  "updated": "2026-12-23",
+  "records": [
+    {
+      "id": "of-prius-30-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年12月",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "04152-37010",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-prius-50-early-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2015年12月〜2017年11月",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "04152-37010",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-prius-50-late-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2017年11月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10003",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-prius-50-late-sf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2017年11月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4040",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-prius-50-late-mf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2017年11月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3910",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-aqua-nhp10-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜",
+        "engine": "1NZ-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10003",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-aqua-nhp10-sf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜",
+        "engine": "1NZ-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4040",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-aqua-nhp10-mf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜",
+        "engine": "1NZ-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3910",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-aqua-mxpk-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10・MXPK11・MXPK15・MXPK16",
+        "yearRange": "2021年7月〜",
+        "engine": "M15A-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10009",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-yaris-ksp210-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210",
+        "yearRange": "2020年2月〜",
+        "engine": "1KR-FE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "04152-40060",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=7",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-yaris-mxp-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "MXPA10・MXPA15・MXPH10・MXPH15",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10009",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=7",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-harrier-mxua80-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "MXUA80・MXUA85",
+        "yearRange": "2020年6月〜",
+        "engine": "M20A-FKS"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10009",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-harrier-axuh80-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー（ハイブリッド）",
+        "modelCode": "AXUH80・AXUH85",
+        "yearRange": "2020年6月〜",
+        "engine": "A25A-FXS"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10009",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollacross-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "ZSG10",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FAE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10003",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollacross-sf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "ZSG10",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FAE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4040",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollacross-mf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "ZSG10",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FAE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3910",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollacross-hv-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "ZVG11・ZVG15",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10003",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollacross-hv-sf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "ZVG11・ZVG15",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4040",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollacross-hv-mf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "ZVG11・ZVG15",
+        "yearRange": "2021年9月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3910",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollasport-hv-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ（ハイブリッド）",
+        "modelCode": "ZWE211H",
+        "yearRange": "2018年6月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "90915-10003",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollasport-hv-sf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ（ハイブリッド）",
+        "modelCode": "ZWE211H",
+        "yearRange": "2018年6月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4040",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-corollasport-hv-mf",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ（ハイブリッド）",
+        "modelCode": "ZWE211H",
+        "yearRange": "2018年6月〜",
+        "engine": "2ZR-FXE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3910",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-102）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=01toyota&Line=1",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（トヨタ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-fit-gk-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6",
+        "yearRange": "2013年9月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "15400-RTA-004",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-fit-gk-sf",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6",
+        "yearRange": "2013年9月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4080",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-106）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-fit-gk-mf",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6",
+        "yearRange": "2013年9月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3950",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-106）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-fit-gr-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GR1・GR2・GR3・GR4",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "15400-RTA-004",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-fit-gr-sf",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GR1・GR2・GR3・GR4",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4080",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-106）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-fit-gr-mf",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GR1・GR2・GR3・GR4",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3950",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-106）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=5",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-vezel-ru-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "ヴェゼル",
+        "modelCode": "RU1・RU2",
+        "yearRange": "2013年12月〜",
+        "engine": "L15B"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "15400-RTA-004",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-vezel-ru-sf",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "ヴェゼル",
+        "modelCode": "RU1・RU2",
+        "yearRange": "2013年12月〜",
+        "engine": "L15B"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4080",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-106）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-vezel-ru-mf",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "ヴェゼル",
+        "modelCode": "RU1・RU2",
+        "yearRange": "2013年12月〜",
+        "engine": "L15B"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3950",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-106）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=04honda&Line=0",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ホンダ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-serena-c27-gen",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27",
+        "yearRange": "2016年8月〜",
+        "engine": "MR20DD",
+        "gradeNote": "S"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "日産",
+        "partNumber": "AY100-NS004",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=03nissan&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（日産）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-serena-c27-sf",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27",
+        "yearRange": "2016年8月〜",
+        "engine": "MR20DD",
+        "gradeNote": "S"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4060",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-104）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=03nissan&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（日産）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-serena-c27-mf",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27",
+        "yearRange": "2016年8月〜",
+        "engine": "MR20DD",
+        "gradeNote": "S"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3930",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-104）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=03nissan&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（日産）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-serena-hc27-gen",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ e-POWER",
+        "modelCode": "HC27・HFC27",
+        "yearRange": "2018年3月〜",
+        "engine": "HR12DE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "日産",
+        "partNumber": "AY100-NS004",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=03nissan&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（日産）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-serena-hc27-sf",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ e-POWER",
+        "modelCode": "HC27・HFC27",
+        "yearRange": "2018年3月〜",
+        "engine": "HR12DE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4060",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-104）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=03nissan&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（日産）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-serena-hc27-mf",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ e-POWER",
+        "modelCode": "HC27・HFC27",
+        "yearRange": "2018年3月〜",
+        "engine": "HR12DE"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3930",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-104）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=03nissan&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（日産）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-spacia-mk53-gen",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2017年12月〜",
+        "engine": "R06A"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "スズキ",
+        "partNumber": "16510-84M00",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=08suzuki&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（スズキ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-jimny-jb64-gen",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64W",
+        "yearRange": "2018年7月〜",
+        "engine": "R06A(T)"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "スズキ",
+        "partNumber": "16510-84M00",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "notes": "適合表ではデンソー SF-1／MF-1 欄が「－」（設定なし）です。",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=08suzuki&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（スズキ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-jimnysierra-jb74-gen",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニーシエラ",
+        "modelCode": "JB74W",
+        "yearRange": "2018年7月〜",
+        "engine": "K15B"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "スズキ",
+        "partNumber": "16510-81404",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=08suzuki&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（スズキ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-jimnysierra-jb74-sf",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニーシエラ",
+        "modelCode": "JB74W",
+        "yearRange": "2018年7月〜",
+        "engine": "K15B"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4030",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-101）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=08suzuki&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（スズキ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-jimnysierra-jb74-mf",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニーシエラ",
+        "modelCode": "JB74W",
+        "yearRange": "2018年7月〜",
+        "engine": "K15B"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3900",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-101）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=08suzuki&Line=2",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（スズキ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-tanto-la600-gen",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2013年10月〜2019年7月",
+        "engine": "KF"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ダイハツ",
+        "partNumber": "15601-B2030-000",
+        "name": "純正オイルフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=07daihatsu&Line=3",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ダイハツ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-tanto-la600-sf",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2013年10月〜2019年7月",
+        "engine": "KF"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-4050",
+        "name": "スポーツオイルフィルター SF-1（型式 SF-103）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=07daihatsu&Line=3",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ダイハツ）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "of-tanto-la600-mf",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2013年10月〜2019年7月",
+        "engine": "KF"
+      },
+      "category": "oil-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "115010-3920",
+        "name": "スポーツオイルフィルター MF-1（型式 MF-103）"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.denso.com/cgi-bin/SOF/soundList.cgi?maker=07daihatsu&Line=3",
+        "title": "デンソー スポーツオイルフィルター 車種別適合表（ダイハツ）",
+        "verifiedOn": "2026-12-23"
+      }
+    }
+  ]
+}

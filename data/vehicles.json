@@ -1,0 +1,17 @@
+{
+  "vehicles": [
+    { "slug": "toyota-prius", "maker": "トヨタ", "model": "プリウス", "aliases": ["PRIUS", "ぷりうす"] },
+    { "slug": "toyota-aqua", "maker": "トヨタ", "model": "アクア", "aliases": ["AQUA", "あくあ"] },
+    { "slug": "toyota-yaris", "maker": "トヨタ", "model": "ヤリス", "aliases": ["YARIS", "ヤリスクロス"] },
+    { "slug": "toyota-harrier", "maker": "トヨタ", "model": "ハリアー", "aliases": ["HARRIER"] },
+    { "slug": "toyota-corolla-cross", "maker": "トヨタ", "model": "カローラ クロス", "aliases": ["COROLLA CROSS", "カローラクロス"] },
+    { "slug": "toyota-corolla-sport", "maker": "トヨタ", "model": "カローラ スポーツ", "aliases": ["COROLLA SPORT", "カローラスポーツ"] },
+    { "slug": "honda-n-box", "maker": "ホンダ", "model": "N-BOX", "aliases": ["NBOX", "エヌボックス", "Ｎ－ＢＯＸ", "Nボックス"] },
+    { "slug": "honda-fit", "maker": "ホンダ", "model": "フィット", "aliases": ["FIT", "フィット e:HEV"] },
+    { "slug": "honda-vezel", "maker": "ホンダ", "model": "ヴェゼル", "aliases": ["VEZEL", "ベゼル"] },
+    { "slug": "nissan-serena", "maker": "日産", "model": "セレナ", "aliases": ["SERENA"] },
+    { "slug": "suzuki-spacia", "maker": "スズキ", "model": "スペーシア", "aliases": ["SPACIA"] },
+    { "slug": "suzuki-jimny", "maker": "スズキ", "model": "ジムニー", "aliases": ["JIMNY", "ジムニーシエラ"] },
+    { "slug": "daihatsu-tanto", "maker": "ダイハツ", "model": "タント", "aliases": ["TANTO"] }
+  ]
+}

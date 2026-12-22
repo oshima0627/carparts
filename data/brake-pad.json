@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "category": "brake-pad",
+  "updated": "2026-12-23",
+  "records": [
+    {
+      "id": "bp-prius-50-f",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2015年12月〜"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT034",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-prius-50-r",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2015年12月〜"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT046Z",
+        "name": "ブレーキパッド",
+        "position": "リヤ"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-prius-30-f",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年12月"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT034",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-prius-30-r",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年12月"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT046Z",
+        "name": "ブレーキパッド",
+        "position": "リヤ"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-aqua-nhp10-f",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT045",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-harrier-zsu60w-a",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "ZSU60W",
+        "yearRange": "2013年12月〜2017年5月",
+        "gradeNote": "G'Sを除く"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT037",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：G'Sを除く。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-harrier-zsu60w-b",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "ZSU60W",
+        "yearRange": "2017年5月〜2020年5月",
+        "gradeNote": "G'Sを除く"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HT056",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：G'Sを除く。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-nbox-jf3-f",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3",
+        "yearRange": "2017年9月〜",
+        "gradeNote": "ターボ無（2WD）"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HH023Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：ターボ無（2WD）。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-fit-gk5-f",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK5",
+        "yearRange": "2013年9月〜",
+        "gradeNote": "RS"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HH015Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：RS。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-fit-gr-f",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GR1・GR2・GR3・GR4",
+        "yearRange": "2021年6月〜"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HH015Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-serena-c27-r",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27・GC27・GFC27",
+        "yearRange": "2016年8月〜"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HN019Z",
+        "name": "ブレーキパッド",
+        "position": "リヤ"
+      },
+      "fit": "compatible",
+      "notes": "カタログではフロント欄が「-」です。",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-spacia-mk53s-2wd",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2017年12月〜",
+        "gradeNote": "G、X、XZ：2WD"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HS011Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：G、X、XZ：2WD。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-spacia-mk53s-4wd",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53S",
+        "yearRange": "2017年12月〜",
+        "gradeNote": "G、X、XZ、GS、XS、XST、XZT：4WD"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HS006Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：G、X、XZ、GS、XS、XST、XZT：4WD。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-jimny-jb64w",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64W",
+        "yearRange": "2021年9月〜",
+        "gradeNote": "XC（デュアルセンサーブレーキサポート）4WD"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HS013Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "conditional",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      },
+      "notes": "カタログの記載対象：XC（デュアルセンサーブレーキサポート）4WD。グレード・仕様によって適合が異なる場合があります。"
+    },
+    {
+      "id": "bp-tanto-la650s",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA650S・LA660S",
+        "yearRange": "2019年7月〜"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HD007Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "bp-tanto-la600s-b",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600S・LA610S",
+        "yearRange": "2015年5月〜2019年7月"
+      },
+      "category": "brake-pad",
+      "part": {
+        "kind": "compatible",
+        "maker": "日立Astemo",
+        "partNumber": "HD007Z",
+        "name": "ブレーキパッド",
+        "position": "フロント"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://www.aftermarket.astemo.com/japan/ja/automotive/assets/docs/BRF_ASTEMO_BRAKE_PAD_2024_CATALOG_JA.pdf",
+        "title": "日立Astemo ブレーキパッド カタログ（2025年3月調査）",
+        "verifiedOn": "2026-12-23"
+      }
+    }
+  ]
+}

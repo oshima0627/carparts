@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": 1,
+  "category": "ac-filter",
+  "updated": "2026-12-23",
+  "records": [
+    {
+      "id": "ac-prius-60-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "MXWH60・MXWH65・ZVW60・ZVW65",
+        "yearRange": "2023年1月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-60-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "MXWH60・MXWH65・ZVW60・ZVW65",
+        "yearRange": "2023年1月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-60-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "MXWH60・MXWH65・ZVW60・ZVW65",
+        "yearRange": "2023年1月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-76020",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-50-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2015年12月〜2023年1月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-50-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2015年12月〜2023年1月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-50-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW50・ZVW51・ZVW55",
+        "yearRange": "2015年12月〜2023年1月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-30-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年12月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1009",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-30-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年12月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1009",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-prius-30-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "プリウス",
+        "modelCode": "ZVW30",
+        "yearRange": "2009年5月〜2015年12月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-30040",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-aqua-10-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10・MXPK11・MXPK15・MXPK16",
+        "yearRange": "2021年7月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-aqua-10-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10・MXPK11・MXPK15・MXPK16",
+        "yearRange": "2021年7月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-aqua-10-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "MXPK10・MXPK11・MXPK15・MXPK16",
+        "yearRange": "2021年7月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-aqua-nhp10-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜2021年7月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1009",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-aqua-nhp10-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜2021年7月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1009",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-aqua-nhp10-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "アクア",
+        "modelCode": "NHP10",
+        "yearRange": "2011年12月〜2021年7月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-52040",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-yaris-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210・MXPA10・MXPA15",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-yaris-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210・MXPA10・MXPA15",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-yaris-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス",
+        "modelCode": "KSP210・MXPA10・MXPA15",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-28020",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-yaris-hv-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス（ハイブリッド）",
+        "modelCode": "MXPH10・MXPH14・MXPH15・MXPH17",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-yaris-hv-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス（ハイブリッド）",
+        "modelCode": "MXPH10・MXPH14・MXPH15・MXPH17",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-yaris-hv-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ヤリス（ハイブリッド）",
+        "modelCode": "MXPH10・MXPH14・MXPH15・MXPH17",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-28020",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-60-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "ZSU60・ZSU65・ASU60・ASU65",
+        "yearRange": "2013年12月〜2020年6月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1009",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-60-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "ZSU60・ZSU65・ASU60・ASU65",
+        "yearRange": "2013年12月〜2020年6月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1009",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-60-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "ZSU60・ZSU65・ASU60・ASU65",
+        "yearRange": "2013年12月〜2020年6月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-52040",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-80-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "MXUA80・MXUA85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-80-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "MXUA80・MXUA85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-80-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー",
+        "modelCode": "MXUA80・MXUA85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-80hv-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー（ハイブリッド）",
+        "modelCode": "AXUH80・AXUH85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-80hv-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー（ハイブリッド）",
+        "modelCode": "AXUH80・AXUH85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-harrier-80hv-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "ハリアー（ハイブリッド）",
+        "modelCode": "AXUH80・AXUH85",
+        "yearRange": "2020年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollacross-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "MXGA10・ZSG10",
+        "yearRange": "2021年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollacross-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "MXGA10・ZSG10",
+        "yearRange": "2021年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollacross-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス",
+        "modelCode": "MXGA10・ZSG10",
+        "yearRange": "2021年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollacross-hv-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "MXGH15・ZVG11・ZVG13・ZVG15・ZVG16",
+        "yearRange": "2021年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollacross-hv-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "MXGH15・ZVG11・ZVG13・ZVG15・ZVG16",
+        "yearRange": "2021年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollacross-hv-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ クロス（ハイブリッド）",
+        "modelCode": "MXGH15・ZVG11・ZVG13・ZVG15・ZVG16",
+        "yearRange": "2021年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollasport-dcc",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ",
+        "modelCode": "NRE210・NRE214・MZEA12",
+        "yearRange": "2018年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC1014",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollasport-dcp",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ",
+        "modelCode": "NRE210・NRE214・MZEA12",
+        "yearRange": "2018年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP1014",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-corollasport-gen",
+      "vehicle": {
+        "maker": "トヨタ",
+        "model": "カローラ スポーツ",
+        "modelCode": "NRE210・NRE214・MZEA12",
+        "yearRange": "2018年6月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "トヨタ",
+        "partNumber": "87139-58010",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-nbox-jf5-dcc",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF5・JF6",
+        "yearRange": "2023年10月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC3009",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-nbox-jf5-dcp",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF5・JF6",
+        "yearRange": "2023年10月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP3009",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-nbox-jf5-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF5・JF6",
+        "yearRange": "2023年10月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "80292-32R-J01",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-nbox-jf3-dcc",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3・JF4",
+        "yearRange": "2017年9月〜2023年10月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC3009",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-nbox-jf3-dcp",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3・JF4",
+        "yearRange": "2017年9月〜2023年10月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP3009",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-nbox-jf3-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "N-BOX",
+        "modelCode": "JF3・JF4",
+        "yearRange": "2017年9月〜2023年10月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "80292-TTA-941",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-fit-gk-dcc",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6",
+        "yearRange": "2013年9月〜2020年2月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC3008",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-fit-gk-dcp",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6",
+        "yearRange": "2013年9月〜2020年2月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP3008",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-fit-gk-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット",
+        "modelCode": "GK3・GK4・GK5・GK6",
+        "yearRange": "2013年9月〜2020年2月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "80291-T5A-J01",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-fit-gr-hv-dcc",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット e:HEV",
+        "modelCode": "GR3・GR4・GR6・GR8",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC3008",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-fit-gr-hv-dcp",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット e:HEV",
+        "modelCode": "GR3・GR4・GR6・GR8",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP3008",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-fit-gr-hv-gen",
+      "vehicle": {
+        "maker": "ホンダ",
+        "model": "フィット e:HEV",
+        "modelCode": "GR3・GR4・GR6・GR8",
+        "yearRange": "2020年2月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "genuine",
+        "maker": "ホンダ",
+        "partNumber": "80292-TZA-J01",
+        "name": "純正エアコンフィルター"
+      },
+      "fit": "compatible",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-serena-c28-dcc",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C28系",
+        "yearRange": "2022年12月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC2015",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には AY684-NS028-01（標準）・AY685-NS028-01（DOP）・AY686-NS028（DOP）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-serena-c27-dcc",
+      "vehicle": {
+        "maker": "日産",
+        "model": "セレナ",
+        "modelCode": "C27系",
+        "yearRange": "2016年8月〜2022年12月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC2009",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には AY684-NS009（標準）・AY685-NS009（DOP）・AY686-NS009-01（DOP）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-spacia-mk53-dcc",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK53",
+        "yearRange": "2017年12月〜2023年11月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC7010",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には年式により 95860-55S00／95860-79AJ3（2021年12月〜2023年11月）、95860-79AJ9／99000-79AJ3（2017年12月〜2021年12月）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-spacia-mk54-dcc",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "スペーシア",
+        "modelCode": "MK54・MK94",
+        "yearRange": "2024年9月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC7010",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には 95860-59S00（標準）・99000-79AJ3（DOP）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-jimny-jb64-dcc",
+      "vehicle": {
+        "maker": "スズキ",
+        "model": "ジムニー",
+        "modelCode": "JB64",
+        "yearRange": "2018年7月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC7010",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には 95860-59S00（標準）・95860-74P00（標準）・99000-79AJ3（DOP）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-tanto-la650-dcc",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA650・LA660",
+        "yearRange": "2019年7月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC7003",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には 08975-K9014（DOP）・CAFDC-P7003（DOP）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-tanto-la650-dcp",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA650・LA660",
+        "yearRange": "2019年7月〜"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP7003",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には 08975-K9014（DOP）・CAFDC-P7003（DOP）が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-tanto-la600-dcc",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600・LA610",
+        "yearRange": "2013年10月〜2019年7月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCC7003",
+        "name": "クリーンエアフィルター"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には期間により CAFDC-P7003（DOP）・88568-B2060（標準・G、X）【2015年5月〜2016年11月】、88568-B2080（標準・G、X）【2013年10月〜2015年5月】が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "ac-tanto-la600-dcp",
+      "vehicle": {
+        "maker": "ダイハツ",
+        "model": "タント",
+        "modelCode": "LA600・LA610",
+        "yearRange": "2013年10月〜2019年7月"
+      },
+      "category": "ac-filter",
+      "part": {
+        "kind": "compatible",
+        "maker": "デンソー",
+        "partNumber": "DCP7003",
+        "name": "クリーンエアフィルター プレミアム"
+      },
+      "fit": "compatible",
+      "notes": "純正品番欄には期間により CAFDC-P7003（DOP）・88568-B2060（標準・G、X）【2015年5月〜2016年11月】、88568-B2080（標準・G、X）【2013年10月〜2015年5月】が記載されています。",
+      "source": {
+        "url": "https://am.denso.com/caf/wp-content/uploads/sites/123/%E3%80%90%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E3%80%902026%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91CAF%E8%BB%8A%E7%A8%AE%E5%88%A5%E5%93%81%E7%95%AA%E9%81%A9%E5%90%88%E8%A1%A8%EF%BC%88%E6%B1%8E%E7%94%A8%EF%BC%89.pdf",
+        "title": "デンソー クリーンエアフィルター 車種別品番適合表（2026年度版）",
+        "verifiedOn": "2026-12-23"
+      }
+    }
+  ]
+}
