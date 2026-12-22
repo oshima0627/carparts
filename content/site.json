@@ -77,7 +77,7 @@
   "associateTag": "nexeedcar-22",
 
   "//affiliateEnabled": "true のとき、Amazon検索リンクに &tag=<associateTag> を付け、開示文言とPR表記を出す。公開・アソシエイト登録後に true へ変える。",
-  "affiliateEnabled": false,
+  "affiliateEnabled": true,
 
   "//webAnalyticsToken": "Cloudflare Web Analytics のビーコントークン。未発行なら空。空にすると計測タグを出力しない。",
   "webAnalyticsToken": "",
