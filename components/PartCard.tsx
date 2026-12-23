@@ -1,7 +1,7 @@
 import Link from "next/link";
 import CopyButton from "./CopyButton";
 import { FIT_LABEL, categoryBySlug, vehicleOf, type RecordItem } from "@/lib/data";
-import { amazonUrlFor } from "@/lib/affiliate";
+import { AD_REL, amazonUrlFor, moshimoEnabled, rakutenUrlFor, yahooUrlFor } from "@/lib/affiliate";
 
 const FIT_STYLE: Record<RecordItem["fit"], string> = {
   compatible: "bg-emerald-100 text-emerald-800 border-emerald-300",
@@ -65,6 +65,29 @@ export default function PartCard({ record, showVehicle = true }: { record: Recor
       >
         Amazonで探す
       </a>
+
+      {moshimoEnabled && (
+        <div className="grid w-full min-w-0 grid-cols-2 gap-2">
+          <a
+            href={rakutenUrlFor(record.part.partNumber)}
+            target="_blank"
+            rel={AD_REL}
+            aria-label={"楽天市場で「" + record.part.partNumber + "」を探す"}
+            className="flex min-h-11 min-w-0 items-center justify-center whitespace-nowrap rounded-xl border-2 border-rakuten bg-white px-1 py-2 text-center text-sm font-bold text-rakuten active:bg-rose-50"
+          >
+            楽天で探す
+          </a>
+          <a
+            href={yahooUrlFor(record.part.partNumber)}
+            target="_blank"
+            rel={AD_REL}
+            aria-label={"Yahoo!ショッピングで「" + record.part.partNumber + "」を探す"}
+            className="flex min-h-11 min-w-0 items-center justify-center whitespace-nowrap rounded-xl border-2 border-yahoo bg-white px-1 py-2 text-center text-sm font-bold text-yahoo active:bg-rose-50"
+          >
+            Yahoo!で探す
+          </a>
+        </div>
+      )}
 
       <p className="break-anywhere text-xs text-slate-500">
         出典：

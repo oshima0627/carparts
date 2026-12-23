@@ -2,6 +2,7 @@
 import { useMemo, useState } from "react";
 import PartCard from "./PartCard";
 import DealHighlight from "./DealHighlight";
+import ShopHighlight from "./ShopHighlight";
 import type { RecordItem } from "@/lib/data";
 import { buildDoc, matchesQuery, type SearchDoc } from "@/lib/search";
 
@@ -68,6 +69,7 @@ export default function SearchBox({ items, categories, initialCategory = "" }: {
               </div>
             ))}
           </div>
+          {shown.length > 8 && <ShopHighlight shop="carclub" />}
         </div>
       )}
     </section>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import site from "@/content/site.json";
-import { affiliateEnabled } from "@/lib/affiliate";
+import { a8Enabled, affiliateEnabled, moshimoEnabled } from "@/lib/affiliate";
 
 const title = "プライバシーポリシー";
 const description = "「車パーツ適合帳」におけるアクセス解析・広告・個人情報の取り扱い、およびPR・アフィリエイト表記について。";
@@ -25,6 +25,15 @@ export default function Privacy() {
           <p className="mt-1">当サイトは Amazonアソシエイト・プログラムに参加しており、部品番号での Amazon 検索リンクを掲載しています。{site.affiliateDisclosure}</p>
         ) : (
           <p className="mt-1">現在、Amazon への検索リンクにはアソシエイトのトラッキングIDを付けていません。Amazonアソシエイトの利用を開始した時点で、このページとフッターに開示文言を表示します。</p>
+        )}
+        {(moshimoEnabled || a8Enabled) && (
+          <p className="mt-1">
+            当サイトは、
+            {moshimoEnabled && "もしもアフィリエイト（楽天市場・Yahoo!ショッピング・Carclub など）"}
+            {moshimoEnabled && a8Enabled && "および"}
+            {a8Enabled && "A8.net（HID屋 など）"}
+            のアフィリエイトプログラムにも参加しており、部品番号での楽天市場・Yahoo!ショッピングの検索リンクや、カー用品ショップへの広告リンクを掲載しています。これらは広告（PR）です。
+          </p>
         )}
         <p className="mt-1">広告リンクを含むページには、その旨を表示します。リンク先で購入があった場合に、当サイトの運営者が紹介料を受け取ることがあります。</p>
       </section>

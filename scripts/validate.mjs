@@ -164,6 +164,13 @@ export function loadAll({ dataDir = DATA } = {}) {
   if (JSON.stringify([...slugs].sort()) !== JSON.stringify([...CATEGORIES].sort())) errors.push("content/site.json のカテゴリ slug が想定と違う");
   if (typeof site.affiliateEnabled !== "boolean") errors.push("content/site.json: affiliateEnabled は boolean");
   if (site.affiliateEnabled && !site.associateTag) errors.push("content/site.json: affiliateEnabled=true だが associateTag が空");
+  {
+    const af = site.affiliates || {};
+    for (const k of ["rakuten", "yahoo"]) for (const p of ["a_id", "p_id", "pc_id", "pl_id"]) if (!/^\d+$/.test(String(af[k]?.[p] ?? ""))) errors.push("content/site.json affiliates." + k + "." + p + " が数字でない");
+    if (!/^https:\/\/af\.moshimo\.com\/af\/c\/click\?a_id=\d+/.test(String(af.carclub?.url ?? ""))) errors.push("content/site.json affiliates.carclub.url がもしものクリックURLでない");
+    if (!/^https:\/\/px\.a8\.net\/svt\/ejp\?a8mat=/.test(String(af.hidya?.url ?? ""))) errors.push("content/site.json affiliates.hidya.url がA8のリンクでない");
+    if (JSON.stringify(af).includes("tekigouhyou.hidya.co.jp")) errors.push("content/site.json affiliates: 成果対象外URL tekigouhyou.hidya.co.jp を含む");
+  }
 
   const vehicles = JSON.parse(fs.readFileSync(path.join(dataDir, "vehicles.json"), "utf8")).vehicles;
   const vslugs = new Set();

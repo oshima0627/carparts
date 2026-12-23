@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import SearchBox from "@/components/SearchBox";
 import PartCard from "@/components/PartCard";
 import DealHighlight from "@/components/DealHighlight";
+import ShopHighlight from "@/components/ShopHighlight";
 import JsonLd from "@/components/JsonLd";
 import { categories, categoryBySlug, recordsOfCategory, site, vehicleOf, vehiclesWithData } from "@/lib/data";
 import { indexed } from "@/lib/indexed";
@@ -68,6 +69,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             </section>
           )}
 
+          {(slug === "oil-filter" || slug === "ac-filter" || slug === "brake-pad") && records.length > 5 && <ShopHighlight shop="carclub" />}
+
           <section className="mt-6">
             <h2 className="text-lg font-bold">{c.name}の適合一覧（{records.length} 件）</h2>
             <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -83,6 +86,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
               ))}
             </div>
           </section>
+          <ShopHighlight shop={slug === "wiper" || slug === "battery" ? "carclub" : "hidya"} />
         </>
       )}
     </>

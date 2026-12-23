@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PartCard from "@/components/PartCard";
 import DealHighlight from "@/components/DealHighlight";
+import ShopHighlight from "@/components/ShopHighlight";
 import JsonLd from "@/components/JsonLd";
 import { categories, recordsOfVehicle, site, vehicles, vehiclesWithData } from "@/lib/data";
 
@@ -44,17 +45,25 @@ export default async function VehiclePage({ params }: { params: Promise<{ slug: 
       <p className="mt-2 text-sm text-slate-700">掲載している型式：<span className="break-anywhere font-mono">{codes.join("、")}</span></p>
       <p className="mt-1 text-sm text-slate-600">同じ車種でも型式・年式・グレードで適合が変わります。車検証の型式と照らし合わせてください（<Link href="/guide/shaken/" className="text-brand underline">確認方法</Link>）。</p>
 
+      {(groups.length === 3 || groups.length === 4) && <ShopHighlight shop="carclub" />}
       {groups.map(({ c, rows }, gi) => (
         <section key={c.slug} className="mt-7">
           <h2 className="text-xl font-bold"><Link href={"/categories/" + c.slug + "/"} className="hover:underline">{c.name}</Link>（{rows.length} 件）</h2>
           <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2">
             {rows.map((r) => <PartCard key={r.id} record={r} />)}
           </div>
+          {gi === 0 && groups.length === 2 && (
+            <ShopHighlight shop="hidya" />
+          )}
+          {gi === 3 && groups.length > 4 && <ShopHighlight shop="carclub" />}
           {gi === 1 && groups.length > 2 && (
             <DealHighlight heading={v.model + "の消耗品をまとめて確認"} body="オイル交換やワイパー交換の時期に合わせて、必要な部品の型番を控えておくと探しやすくなります。" query={v.model + " 消耗品"} cta={"Amazonで" + v.model + "の関連商品を見る"} />
           )}
         </section>
       ))}
+      {groups.length > 2 && <ShopHighlight shop="hidya" />}
+      {groups.length === 1 && <ShopHighlight shop="hidya" />}
+      {groups.length === 2 && <ShopHighlight shop="carclub" />}
     </>
   );
 }

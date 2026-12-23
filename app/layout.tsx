@@ -3,7 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 import site from "@/content/site.json";
 import { categories, recordsOfCategory } from "@/lib/data";
-import { affiliateEnabled } from "@/lib/affiliate";
+import { adsEnabled } from "@/lib/affiliate";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.origin),
@@ -37,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </nav>
           </div>
         </header>
-        {affiliateEnabled && (
+        {adsEnabled && (
           <p className="bg-amber-50 px-4 py-1.5 text-center text-xs text-amber-900">{site.prLabel}</p>
         )}
         <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6">{children}</main>
@@ -56,7 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <p className="text-xs leading-relaxed">
               掲載している適合情報は、各メーカーが公開している公式適合表・カタログをもとに確認したものです。同じ型式でも年式・グレード・仕様・過去の部品交換によって適合が異なる場合があります。購入・取付の前に、必ず車両の型式と現品の品番、メーカー公式情報をご確認ください。ブレーキなど保安部品の交換は整備工場など専門業者にご相談ください。
             </p>
-            {affiliateEnabled && <p className="text-xs">{site.affiliateDisclosure}</p>}
+            {adsEnabled && <p className="text-xs">{site.affiliateDisclosure}</p>}
             <p className="text-xs">© {site.name}（運営：{site.author}）</p>
           </div>
         </footer>
