@@ -57,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               掲載している適合情報は、各メーカーが公開している公式適合表・カタログをもとに確認したものです。同じ型式でも年式・グレード・仕様・過去の部品交換によって適合が異なる場合があります。購入・取付の前に、必ず車両の型式と現品の品番、メーカー公式情報をご確認ください。ブレーキなど保安部品の交換は整備工場など専門業者にご相談ください。
             </p>
             {adsEnabled && <p className="text-xs">{site.affiliateDisclosure}</p>}
-            <p className="text-xs">© {site.name}（運営：{site.author}）</p>
+            <p className="text-center text-xs">© 2026 {site.name}</p>
           </div>
         </footer>
         {site.webAnalyticsToken && (
