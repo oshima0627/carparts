@@ -45,6 +45,9 @@ export default async function VehiclePage({ params }: { params: Promise<{ slug: 
       <p className="mt-2 text-sm text-slate-700">掲載している型式：<span className="break-anywhere font-mono">{codes.join("、")}</span></p>
       <p className="mt-1 text-sm text-slate-600">同じ車種でも型式・年式・グレードで適合が変わります。車検証の型式と照らし合わせてください（<Link href="/guide/shaken/" className="text-brand underline">確認方法</Link>）。</p>
 
+      {/* オートウェイ枠：カテゴリが2つ以下の車種は本文冒頭の説明の後に置く（末尾は HID屋 枠） */}
+      {groups.length <= 2 && <ShopHighlight shop="autoway" />}
+
       {(groups.length === 3 || groups.length === 4) && <ShopHighlight shop="carclub" />}
       {groups.map(({ c, rows }, gi) => (
         <section key={c.slug} className="mt-7">
@@ -52,10 +55,14 @@ export default async function VehiclePage({ params }: { params: Promise<{ slug: 
           <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2">
             {rows.map((r) => <PartCard key={r.id} record={r} />)}
           </div>
+          {/* オートウェイ枠：カテゴリ3つの車種は最初のカテゴリの後（Carclub 枠と Amazon 枠の間）に置く */}
+          {gi === 0 && groups.length === 3 && <ShopHighlight shop="autoway" />}
           {gi === 0 && groups.length === 2 && (
             <ShopHighlight shop="hidya" />
           )}
           {gi === 3 && groups.length > 4 && <ShopHighlight shop="carclub" />}
+          {/* オートウェイ枠：カテゴリ4つ以上の車種は3つ目のカテゴリの後（Amazon 枠と次の PR 枠の間）に置く */}
+          {gi === 2 && groups.length > 3 && <ShopHighlight shop="autoway" />}
           {gi === 1 && groups.length > 2 && (
             <DealHighlight heading={v.model + "の消耗品をまとめて確認"} body="オイル交換やワイパー交換の時期に合わせて、必要な部品の型番を控えておくと探しやすくなります。" query={v.model + " 消耗品"} cta={"Amazonで" + v.model + "の関連商品を見る"} />
           )}

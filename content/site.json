@@ -131,6 +131,13 @@
       "name": "HID屋（車のLED・HIDライト専門店）",
       "url": "https://px.a8.net/svt/ejp?a8mat=4BIXKL+BVHDR6+54H4+61JSI",
       "pixel": "https://www13.a8.net/0.gif?a8mat=4BIXKL+BVHDR6+54H4+61JSI"
+    },
+    "autoway": {
+      "network": "A8.net",
+      "name": "オートウェイ（タイヤ通販）",
+      "programId": "s00000005057001",
+      "url": "https://px.a8.net/svt/ejp?a8mat=4BIXKL+CC5IOY+130Q+674EQ",
+      "pixel": "https://www11.a8.net/0.gif?a8mat=4BIXKL+CC5IOY+130Q+674EQ"
     }
   }
 }

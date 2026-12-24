@@ -23,10 +23,11 @@ export const affiliateEnabled: boolean = Boolean(site.affiliateEnabled && site.a
 
 /** もしもアフィリエイト（楽天・Yahoo!・Carclub）のリンクを出すか。 */
 export const moshimoEnabled: boolean = Boolean(site.affiliates.moshimoEnabled);
-/** A8.net（HID屋）のリンクを出すか。 */
+/** A8.net（HID屋・オートウェイ）のリンクを出すか。 */
 export const a8Enabled: boolean = Boolean(site.affiliates.a8Enabled);
 /** 広告リンクが1つでもあるか。PR表記・開示文言の表示判定に使う。 */
 export const adsEnabled: boolean = affiliateEnabled || moshimoEnabled || a8Enabled;
 
 export const hidya = site.affiliates.hidya;
 export const carclub = site.affiliates.carclub;
+export const autoway = site.affiliates.autoway;

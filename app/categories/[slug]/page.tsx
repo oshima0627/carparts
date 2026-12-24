@@ -69,7 +69,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             </section>
           )}
 
-          {(slug === "oil-filter" || slug === "ac-filter" || slug === "brake-pad") && records.length > 5 && <ShopHighlight shop="carclub" />}
+          {(slug === "oil-filter" || slug === "ac-filter") && records.length > 5 && <ShopHighlight shop="carclub" />}
+          {slug === "brake-pad" && records.length > 5 && <ShopHighlight shop="autoway" />}
 
           <section className="mt-6">
             <h2 className="text-lg font-bold">{c.name}の適合一覧（{records.length} 件）</h2>

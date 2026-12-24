@@ -169,6 +169,8 @@ export function loadAll({ dataDir = DATA } = {}) {
     for (const k of ["rakuten", "yahoo"]) for (const p of ["a_id", "p_id", "pc_id", "pl_id"]) if (!/^\d+$/.test(String(af[k]?.[p] ?? ""))) errors.push("content/site.json affiliates." + k + "." + p + " が数字でない");
     if (!/^https:\/\/af\.moshimo\.com\/af\/c\/click\?a_id=\d+/.test(String(af.carclub?.url ?? ""))) errors.push("content/site.json affiliates.carclub.url がもしものクリックURLでない");
     if (!/^https:\/\/px\.a8\.net\/svt\/ejp\?a8mat=/.test(String(af.hidya?.url ?? ""))) errors.push("content/site.json affiliates.hidya.url がA8のリンクでない");
+    if (!/^https:\/\/px\.a8\.net\/svt\/ejp\?a8mat=/.test(String(af.autoway?.url ?? ""))) errors.push("content/site.json affiliates.autoway.url がA8のリンクでない");
+    if (!/^https:\/\/www\d+\.a8\.net\/0\.gif\?a8mat=/.test(String(af.autoway?.pixel ?? ""))) errors.push("content/site.json affiliates.autoway.pixel がA8の計測ピクセルでない");
     if (JSON.stringify(af).includes("tekigouhyou.hidya.co.jp")) errors.push("content/site.json affiliates: 成果対象外URL tekigouhyou.hidya.co.jp を含む");
   }
 

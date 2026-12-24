@@ -79,3 +79,10 @@ test("Carclub と HID屋 のリンク・計測ピクセルが提携時の値と�
   assert.ok(!JSON.stringify(siteJson.affiliates).includes("tekigouhyou.hidya.co.jp"));
   assert.equal(moshimoClickUrl({ a_id: "1", p_id: "2", pc_id: "3", pl_id: "4" }, "https://example.com/?a=1&b=2").endsWith("&url=https%3A%2F%2Fexample.com%2F%3Fa%3D1%26b%3D2"), true);
 });
+
+test("オートウェイ（A8.net）のリンクURL・計測ピクセルが提携時の値と一致する", () => {
+  assert.equal(siteJson.affiliates.autoway.url, "https://px.a8.net/svt/ejp?a8mat=4BIXKL+CC5IOY+130Q+674EQ");
+  assert.equal(siteJson.affiliates.autoway.pixel, "https://www11.a8.net/0.gif?a8mat=4BIXKL+CC5IOY+130Q+674EQ");
+  assert.equal(siteJson.affiliates.autoway.programId, "s00000005057001");
+  assert.equal(siteJson.affiliates.a8Enabled, true);
+});
